@@ -1,0 +1,30 @@
+export interface VisitDTO {
+  id: number;
+  patientId: string;
+  patientCode: string;
+  doctorId: string;
+  hospitalId: string;
+  clinicId: string;
+  patientName: string;
+  hospitalName: string;
+  campus: string | null;
+  division: string;
+  clinicName: string;
+  doctorName: string;
+  gender: string;
+  age: string;
+  queueNumber: number;
+  reasonForVisit: string;
+  checkInDate: number;
+  checkOutDate: number;
+  isTreated: boolean;
+  isVitalSign: boolean;
+  dynamicValues: any;
+  chiefComplaint?: string;
+  createdBy: number;
+  updatedBy: number | null;
+  deletedBy: number | null;
+  createdAt: number | null;
+  updatedAt: number | null;
+  deletedAt: number | null;
+}

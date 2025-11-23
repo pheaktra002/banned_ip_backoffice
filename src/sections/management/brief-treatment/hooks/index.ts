@@ -1,0 +1,1 @@
+export { useSearchFilter } from './use-search-filter'; 

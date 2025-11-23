@@ -1,0 +1,51 @@
+export const getLaboratoryItemCols = () => [
+    {
+        name: 'itemCode',
+        id: 'item_code',
+        label: 'Code',
+        searchable: false,
+        orderable: false,
+    },
+    {
+        name: 'itemName',
+        id: 'item_name',
+        label: 'Name',
+        searchable: true,
+        orderable: true,
+    },
+    {
+        name: 'classification',
+        id: 'classification',
+        label: 'Classification',
+        searchable: false,
+        orderable: false,
+    },
+    {
+        name: 'minStock',
+        id: 'min_stock',
+        label: 'Min Stock',
+        searchable: false,
+        orderable: false,
+    },
+    {
+        name: 'strength',
+        id: 'strength',
+        label: 'Strength',
+        searchable: false,
+        orderable: false,
+    },
+    {
+        name: 'unit',
+        id: 'unit',
+        label: 'Unit',
+        searchable: false,
+        orderable: false,
+    },
+    {
+        name: 'remark',
+        id: 'remark',
+        label: 'Remark',
+        searchable: false,
+        orderable: false,
+    },
+];

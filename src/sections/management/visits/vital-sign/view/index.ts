@@ -1,0 +1,1 @@
+export {default as VitalSignDetailsToolbar} from "./vital-sign-details-view";

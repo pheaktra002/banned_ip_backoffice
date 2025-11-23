@@ -1,0 +1,1 @@
+export { getPatientReminderColumns } from './patient-reminder-table-columns'; 

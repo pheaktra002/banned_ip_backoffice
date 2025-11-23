@@ -1,0 +1,1 @@
+export { usePatientPaymentApi } from './use-patient-payment-api'; 

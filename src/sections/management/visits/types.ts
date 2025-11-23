@@ -1,0 +1,29 @@
+export type TVisitListTable = {
+  visitId: any;
+  id: string;
+  createdBy: string;
+  updatedBy: string;
+  deletedBy: string;
+  createdAt: number;
+  updatedAt: number;
+  deletedAt: number;
+  patientId: string;
+  doctorId: string;
+  hospitalId: string;
+  clinicId: string;
+  patientName: string;
+  hospitalName: string;
+  clinicName: string;
+  doctorName: string;
+  gender: string;
+  age: number;
+  queueNumber: number;
+  reasonForVisit: string;
+  checkInDate: number;
+  checkOutDate: number;
+  dynamicValues: any;
+  patientCode: string;
+  isTreated: boolean,
+  isVitalSign: boolean,
+  division: string;
+};

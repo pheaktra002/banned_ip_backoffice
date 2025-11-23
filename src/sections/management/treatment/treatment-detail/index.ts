@@ -1,0 +1,1 @@
+export {default as TreatmentDetail} from './treatment-view';
